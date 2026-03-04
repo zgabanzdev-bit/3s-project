@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --w-app: 1440px;
+  --h-app: 1080px;
+  --h-header: 80px;
+  --h-subheader: 67px;
+
+  --font-sans: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-logo: 'Days One', sans-serif;
+
+  --color-primary: #202F55;
+  --color-accent: #40F3F7;
+  --color-secondary: #4F669D;
+  --color-border: #D6E3EC;
+  --color-error: #D80027;
+  --color-text-main: #202F55;
+  --color-text-muted: #99A6C6;
+  --color-text-gray: #B2BBC2;
+
+  --font-family-sans: var(--font-sans);
+  --font-family-logo: var(--font-logo);
+
+  --color-brand-primary: var(--color-primary);
+  --color-brand-accent: var(--color-accent);
+  --color-brand-secondary: var(--color-secondary);
+  --color-brand-border: var(--color-border);
+  --color-brand-error: var(--color-error);
+  --color-brand-text: var(--color-text-main);
+  --color-brand-text-muted: var(--color-text-muted);
+  --color-brand-text-gray: var(--color-text-gray);
+
+  --spacing-app-w: var(--w-app);
+  --spacing-app-h: var(--h-app);
+  --spacing-header-h: var(--h-header);
+  --spacing-subheader-h: var(--h-subheader);
+}
+
+@layer components {
+  .table-fixed-layout {
+    table-layout: fixed;
+    border-collapse: collapse;
+  }
+
+  .month-subgrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 50%;
+  }
+
+  .split-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    height: 100px;
+    gap: 2px;
+  }
+
+  .label-grid {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    height: 100px;
+  }
+}
